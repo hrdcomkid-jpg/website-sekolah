@@ -1,0 +1,1409 @@
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #172b4d;
+    line-height: 1.7;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+:root {
+    --blue: #123b72;
+    --blue-dark: #0b2344;
+    --yellow: #f5c542;
+    --light: #f4f7fb;
+    --white: #ffffff;
+}
+
+/* NAVBAR */
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px #00000012;
+}
+
+.navbar {
+  max-width: 1200px;
+  width: 90%;
+  margin: auto;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+/* LOGO PROFIL SEKOLAH */
+
+.logo-icon {
+    background: white;
+    color: #123b72;
+    width: 35px;
+    height: 35px;
+    min-width: 35px;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    overflow: hidden;
+}
+
+.logo-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.logo strong {
+    display: block;
+    color: var(--blue);
+}
+
+.logo small {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-menu a {
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #d59c00;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: var(--blue);
+    color: white;
+    font-size: 24px;
+    padding: 5px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    max-width: 1200px;
+    margin: auto;
+    padding: 70px 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-content h1 {
+    font-size: clamp(35px, 4vw, 55px);
+    line-height: 1.2;
+    margin: 20px 0;
+    color: var(--blue-dark);
+}
+
+.hero-content h1 span {
+    color: #d39c00;
+}
+
+.hero-content p {
+    color: #667085;
+    max-width: 520px;
+}
+
+/* FOTO GEDUNG SEKOLAH */
+
+.hero-image {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+}
+
+/* Tampilan HP */
+
+@media (max-width: 850px) {
+    .hero-image img {
+        height: 300px;
+    }
+}
+
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-outline {
+    display: inline-block;
+    padding: 13px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background: var(--blue);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--blue-dark);
+}
+
+.btn-outline {
+    border: 1px solid var(--blue);
+    color: var(--blue);
+}
+
+/* SECTION */
+
+.section {
+    padding: 85px 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-light {
+    max-width: 100%;
+    background: var(--light);
+}
+
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    color: var(--blue-dark);
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #667085;
+}
+
+/* PROFIL */
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.profile-image img {
+    height: 400px;
+    border-radius: 15px;
+}
+
+.profile-content h3 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.profile-content p {
+    color: #667085;
+    margin-bottom: 15px;
+}
+
+.profile-content strong {
+    color: var(--blue);
+}
+
+/* JURUSAN */
+
+.card-grid,
+.news-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px #00000008;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card img {
+    height: 220px;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-number {
+    color: #d39c00;
+    font-weight: bold;
+}
+
+.card-content h3 {
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+.card-content p {
+    color: #667085;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.card-content a {
+    color: var(--blue);
+    font-weight: bold;
+}
+
+/* FASILITAS */
+
+.facility-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.facility {
+    background: var(--light);
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.facility span {
+    font-size: 40px;
+}
+
+.facility h3 {
+    font-size: 17px;
+    margin: 15px 0 8px;
+}
+
+.facility p {
+    color: #667085;
+    font-size: 13px;
+}
+
+/* BERITA */
+
+.news-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px #00000008;
+}
+
+.news-card img {
+    height: 220px;
+}
+
+.news-content {
+    padding: 25px;
+}
+
+.news-content span {
+    color: #b18400;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.news-content h3 {
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+.news-content p {
+    font-size: 14px;
+    color: #667085;
+}
+
+/* KONTAK */
+
+.contact-section {
+    background: var(--blue-dark);
+    color: white;
+    padding: 70px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.contact-section > div {
+    max-width: 650px;
+}
+
+.contact-section h2 {
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.contact-section p {
+    color: #d4deed;
+}
+
+.contact-section .label {
+    color: var(--yellow);
+}
+
+/* FOOTER */
+
+footer {
+    background: #07182e;
+    color: white;
+    padding: 50px 25px 20px;
+}
+
+.footer-content {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-content h3 {
+    margin-bottom: 10px;
+}
+
+.footer-content p {
+    color: #b8c6d9;
+}
+
+.footer-content h4 {
+    margin-bottom: 10px;
+}
+
+.footer-content a {
+    display: block;
+    color: #b8c6d9;
+    margin: 5px 0;
+}
+
+.copyright {
+    border-top: 1px solid #ffffff20;
+    margin-top: 35px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 13px;
+    color: #b8c6d9;
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 850px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 25px;
+        flex-direction: column;
+        gap: 20px;
+        box-shadow: 0 10px 20px #00000010;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 45px;
+    }
+
+    .hero-image img {
+        height: 300px;
+    }
+
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-grid,
+    .news-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .facility-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .contact-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .card-grid,
+    .news-grid,
+    .facility-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-image img {
+        height: 280px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+    .contact-section h2 {
+        font-size: 28px;
+    }
+
+}
+
+/* GURU DAN TENAGA KEPENDIDIKAN */
+
+.principal-card {
+    max-width: 850px;
+    margin: 0 auto 60px;
+    padding: 25px;
+    background: white;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0 8px 25px #0000000d;
+}
+
+.principal-card img {
+    width: 220px;
+    height: 250px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.principal-card h3 {
+    font-size: 25px;
+    margin: 10px 0;
+    color: #123b72;
+}
+
+.principal-card p {
+    color: #667085;
+    margin-top: 10px;
+}
+
+.principal-card .position {
+    color: #b18400;
+    font-weight: bold;
+}
+
+.staff-heading {
+    font-size: 25px;
+    color: #123b72;
+    margin: 45px 0 25px;
+    text-align: center;
+}
+
+.teacher-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.teacher-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 8px 25px #0000000d;
+    transition: 0.3s;
+}
+
+.teacher-card:hover {
+    transform: translateY(-6px);
+}
+
+.teacher-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.teacher-info {
+    padding: 20px 15px 25px;
+}
+
+.teacher-info h3 {
+    color: #123b72;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.teacher-info p {
+    color: #b18400;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.teacher-info span {
+    display: block;
+    color: #667085;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+/* RESPONSIVE GURU */
+
+@media (max-width: 850px) {
+    .teacher-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .principal-card {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 550px) {
+    .teacher-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .principal-card img {
+        width: 100%;
+        max-width: 260px;
+    }
+}
+
+/* FOTO GURU UKURAN KECIL */
+
+.teacher-card img {
+    width: 160px;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    margin: 20px auto 10px;
+    display: block;
+}
+
+
+/* FOTO KEPALA SEKOLAH */
+
+.principal-card img {
+    width: 220px;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+}
+
+/* HUBUNGI SEKOLAH */
+
+.contact-section {
+    display: block;
+    background: #0b2344;
+    color: white;
+    padding: 80px 25px;
+}
+
+.contact-header {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.contact-header h2 {
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.contact-header p {
+    color: #d4deed;
+}
+
+.contact-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.contact-card {
+    background: white;
+    color: #172b4d;
+    padding: 25px 18px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.contact-icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.contact-card h3 {
+    color: #123b72;
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    color: #667085;
+    font-size: 13px;
+    min-height: 65px;
+}
+
+.contact-card a {
+    display: inline-block;
+    color: #123b72;
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.contact-card a:hover {
+    color: #d39c00;
+}
+
+/* FORM */
+
+.contact-form {
+    max-width: 750px;
+    margin: 55px auto 0;
+    background: white;
+    color: #172b4d;
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.contact-form h3 {
+    font-size: 25px;
+    color: #123b72;
+    margin-bottom: 10px;
+}
+
+.contact-form > p {
+    color: #667085;
+    margin-bottom: 25px;
+}
+
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 15px 0 7px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5dce5;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #123b72;
+}
+
+.btn-send {
+    width: 100%;
+    background: #123b72;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 22px;
+    cursor: pointer;
+}
+
+.btn-send:hover {
+    background: #d39c00;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-header h2 {
+        font-size: 27px;
+    }
+
+    .contact-form {
+        padding: 22px;
+    }
+}
+
+/* Visi dan Misi */
+
+.visi-misi {
+    padding: 60px 8%;
+    background: #f4f7fb;
+}
+
+.visi-misi .section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.visi-misi .section-title h2 {
+    color: #123b72;
+    font-size: 30px;
+}
+
+.visi-misi .section-title p {
+    color: #666;
+}
+
+.visi-misi-content {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 25px;
+}
+
+.visi-box,
+.misi-box {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border-top: 5px solid #f5c542;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+}
+
+.visi-box h3,
+.misi-box h3 {
+    color: #123b72;
+    margin-bottom: 18px;
+}
+
+.visi-box p,
+.misi-box li {
+    color: #444;
+    line-height: 1.8;
+}
+
+.misi-box ol {
+    padding-left: 22px;
+}
+
+.misi-box li {
+    margin-bottom: 10px;
+}
+
+@media (max-width: 850px) {
+    .visi-misi-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* DESAIN BARU PROFIL SEKOLAH */
+
+.profil-sekolah {
+    padding: 80px 8%;
+    background: #ffffff;
+}
+
+.profil-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.profil-foto {
+    position: relative;
+}
+
+.profil-foto img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.profil-label {
+    position: absolute;
+    bottom: 18px;
+    left: 18px;
+    right: 18px;
+    background: rgba(18, 59, 114, 0.92);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.profil-informasi {
+    padding: 15px;
+}
+
+.profil-subtitle {
+    color: #d49b00;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.profil-informasi h2 {
+    color: #123b72;
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.garis-profil {
+    width: 75px;
+    height: 5px;
+    background: #f5c542;
+    border-radius: 5px;
+    margin-bottom: 25px;
+}
+
+.profil-informasi p {
+    color: #555;
+    line-height: 1.9;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.profil-slogan {
+    margin-top: 25px;
+    padding: 18px;
+    background: #f4f7fb;
+    border-left: 5px solid #f5c542;
+    color: #123b72;
+    font-weight: bold;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+@media (max-width: 850px) {
+    .profil-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .profil-foto img {
+        height: 300px;
+    }
+
+    .profil-informasi h2 {
+        font-size: 28px;
+    }
+}
+
+
+/* SAMBUTAN KEPALA SEKOLAH */
+
+.sambutan-kepsek {
+    padding: 70px 8%;
+    background: #f4f7fb;
+}
+
+.sambutan-container {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.sambutan-foto img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 18px;
+    border: 5px solid white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.sambutan-label {
+    color: #d49b00;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.sambutan-isi h2 {
+    color: #123b72;
+    font-size: 30px;
+    margin: 12px 0 20px;
+}
+
+.sambutan-isi p {
+    color: #555;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 12px;
+}
+
+.nama-kepsek {
+    margin-top: 25px;
+    padding-left: 15px;
+    border-left: 5px solid #f5c542;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.nama-kepsek strong {
+    color: #123b72;
+    font-size: 18px;
+}
+
+.nama-kepsek span {
+    color: #666;
+    font-size: 14px;
+}
+
+@media (max-width: 850px) {
+    .sambutan-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .sambutan-foto {
+        max-width: 280px;
+        margin: auto;
+    }
+
+    .sambutan-foto img {
+        height: 330px;
+    }
+
+    .sambutan-isi h2 {
+        font-size: 25px;
+    }
+}
+
+
+/* NAMA KEPALA SEKOLAH DI BAWAH FOTO */
+
+.identitas-kepsek {
+    text-align: center;
+    margin-top: 18px;
+    padding: 15px 10px;
+    background: #ffffff;
+    border-radius: 10px;
+    border-bottom: 4px solid #f5c542;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.identitas-kepsek h3 {
+    color: #123b72;
+    font-size: 19px;
+    margin-bottom: 7px;
+}
+
+.identitas-kepsek p {
+    color: #666;
+    font-size: 13px;
+    margin: 0;
+    text-align: center;
+}
+
+
+/* MEMPERBESAR JUDUL TENAGA PENDIDIK */
+.teacher-section h2 {
+    font-size: 42px;
+    font-weight: bold;
+    color: #123b72;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+/* DAFTAR GURU MODEL SEDERHANA */
+
+.teacher-section {
+    padding: 50px 8%;
+    background: #ffffff;
+}
+
+.teacher-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.teacher-heading h2 {
+    color: #123b72;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.teacher-heading p {
+    color: #666;
+    font-size: 15px;
+}
+
+.teacher-list {
+    max-width: 850px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.teacher-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    background: #f7f9fc;
+    border-radius: 8px;
+}
+
+.teacher-item img {
+    width: 75px;
+    height: 85px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 5px;
+}
+
+.teacher-info h3 {
+    color: #123b72;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.teacher-info p {
+    color: #666;
+    font-size: 13px;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .teacher-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* LAYANAN INFORMASI */
+.layanan-section {
+    padding: 65px 8%;
+    background: #ffffff;
+}
+
+.layanan-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.layanan-heading span {
+    color: #d49b00;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.layanan-heading h2 {
+    color: #123b72;
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.layanan-heading p {
+    color: #666;
+    font-size: 15px;
+}
+
+.layanan-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.layanan-item {
+    background: #f4f7fb;
+    padding: 28px 18px;
+    border-radius: 12px;
+    text-align: center;
+    border-bottom: 4px solid #f5c542;
+    transition: 0.3s;
+}
+
+.layanan-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.10);
+}
+
+.layanan-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.layanan-item h3 {
+    color: #123b72;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.layanan-item p {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.7;
+    min-height: 65px;
+}
+
+.layanan-item a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 9px 16px;
+    background: #123b72;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.layanan-item a:hover {
+    background: #f5c542;
+    color: #123b72;
+}
+
+@media (max-width: 850px) {
+    .layanan-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .layanan-container {
+        grid-template-columns: 1fr;
+    }
+
+    .layanan-heading h2 {
+        font-size: 26px;
+    }
+}
+
+
+/* INFORMASI DAN KOMUNIKASI */
+.informasi-komunikasi {
+    padding: 65px 8%;
+    background: #f4f7fb;
+}
+
+.ik-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.ik-heading span {
+    color: #d49b00;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.ik-heading h2 {
+    color: #123b72;
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.ik-heading p {
+    color: #666;
+}
+
+.ik-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 30px;
+}
+
+.ik-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.ik-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.ik-icon {
+    font-size: 28px;
+}
+
+.ik-card h3 {
+    color: #123b72;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.ik-card p {
+    color: #666;
+    font-size: 13px;
+    margin: 0;
+}
+
+.ik-form {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.ik-form h3 {
+    color: #123b72;
+    margin-bottom: 20px;
+}
+
+.ik-form input,
+.ik-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.ik-form textarea {
+    resize: vertical;
+}
+
+.ik-form button {
+    width: 100%;
+    padding: 13px;
+    background: #123b72;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.ik-form button:hover {
+    background: #f5c542;
+    color: #123b72;
+}
+
+@media (max-width: 750px) {
+    .ik-container {
+        grid-template-columns: 1fr;
+    }
+
+    .ik-heading h2 {
+        font-size: 26px;
+    }
+}
